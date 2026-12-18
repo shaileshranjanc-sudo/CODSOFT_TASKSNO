@@ -1,2 +1,2 @@
 # CODSOFT_TASKSNO
-it is for my codsoft internship
+In the titanic project I have used a dataset titanic .csv and analyzed the survival rates of the people on that titanic ship depending on the there gender,fare,class etc attributes and also used logical regression model so as to implement and predict the survival rate of a new passenger used pandas, NumPy and sckcit along with mat plot lib for graphical vizualitions of the required data
